@@ -5,14 +5,20 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Loop 'n' Loot — the roguelite TTRPG played with playing cards</title>
 <meta name="description" content="Loop 'n' Loot is a roguelite tabletop roleplaying game played with ordinary playing cards. Your deck is your life. When one of you dies, you all die, and you loop back stronger.">
+<link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<meta property="og:title" content="Loop 'n' Loot">
+<meta property="og:description" content="Your deck is your life. A roguelite tabletop RPG played with ordinary playing cards.">
+<meta property="og:image" content="https://loopnloot.github.io/assets/header.jpg">
+<meta name="theme-color" content="#000000">
 <style>
   :root {
-    --ink: #14121a;
-    --paper: #fbf7ee;
-    --red: #ff2e63;
-    --cyan: #08d9d6;
-    --yellow: #ffd23f;
-    --muted: #5b5766;
+    --ink: #000000;
+    --paper: #ffffff;
+    --red: #ec008c;
+    --cyan: #fff200;
+    --yellow: #fff200;
+    --muted: #4a4a4a;
   }
   * { box-sizing: border-box; margin: 0; padding: 0; }
   body {
@@ -28,7 +34,7 @@
   header {
     background: var(--ink);
     color: var(--paper);
-    padding: 72px 0 88px;
+    padding: 40px 0 72px;
     position: relative;
     overflow: hidden;
   }
@@ -39,6 +45,7 @@
     color: rgba(255,255,255,0.05);
     pointer-events: none;
   }
+  .hero-img { display: block; width: 100%; max-width: 760px; height: auto; margin: 0 auto 0 -12px; }
   .logo {
     font-size: clamp(48px, 9vw, 96px);
     font-weight: 900;
@@ -57,7 +64,7 @@
     margin-top: 12px;
     font-size: 18px;
     max-width: 560px;
-    color: #d9d4e4;
+    color: #e6e6e6;
   }
   .btn {
     display: inline-block;
@@ -96,6 +103,7 @@
     font-size: 28px; font-weight: 900;
   }
   .card:nth-child(1) .suit { color: var(--ink); }
+  .card { box-shadow: 6px 6px 0 var(--red); }
   .card:nth-child(2) .suit { color: var(--red); }
   .card:nth-child(3) .suit { color: var(--red); }
   .card h3 { font-size: 21px; margin-bottom: 8px; padding-right: 28px; }
@@ -103,7 +111,8 @@
 
   /* Status */
   .status {
-    background: var(--yellow);
+    background: var(--red);
+    color: #fff;
     border-top: 3px solid var(--ink);
     border-bottom: 3px solid var(--ink);
   }
@@ -122,7 +131,7 @@
 
 <header>
   <div class="wrap">
-    <div class="logo">Loop <span>'n'</span> Loot</div>
+    <h1><img class="hero-img" src="assets/header.jpg" alt="Loop 'n' Loot: a poker-inspired roguelite RPG system by Olivier Chateau"></h1>
     <p class="tagline">Your deck is your life.</p>
     <p class="sub">A roguelite tabletop roleplaying game played with ordinary playing cards. No dice. Fast fights, deadly loops.</p>
     <a class="btn" href="https://discord.gg/TBAPm2T8ay">Join the playtest on Discord</a>
