@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Loop 'n' Loot — the roguelite TTRPG played with playing cards</title>
+<meta name="description" content="Loop 'n' Loot is a roguelite tabletop roleplaying game played with ordinary playing cards. Your deck is your life. When one of you dies, you all die, and you loop back stronger.">
+<style>
+  :root {
+    --ink: #14121a;
+    --paper: #fbf7ee;
+    --red: #ff2e63;
+    --cyan: #08d9d6;
+    --yellow: #ffd23f;
+    --muted: #5b5766;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    background: var(--paper);
+    color: var(--ink);
+    line-height: 1.55;
+  }
+  a { color: inherit; }
+  .wrap { max-width: 980px; margin: 0 auto; padding: 0 24px; }
+
+  /* Hero */
+  header {
+    background: var(--ink);
+    color: var(--paper);
+    padding: 72px 0 88px;
+    position: relative;
+    overflow: hidden;
+  }
+  header::after {
+    content: "♠ ♥ ♦ ♣";
+    position: absolute; right: -20px; bottom: -40px;
+    font-size: 180px; letter-spacing: -10px;
+    color: rgba(255,255,255,0.05);
+    pointer-events: none;
+  }
+  .logo {
+    font-size: clamp(48px, 9vw, 96px);
+    font-weight: 900;
+    letter-spacing: -2px;
+    line-height: 1;
+    text-transform: uppercase;
+  }
+  .logo span { color: var(--red); }
+  .tagline {
+    margin-top: 20px;
+    font-size: clamp(22px, 3.4vw, 32px);
+    font-weight: 700;
+    color: var(--yellow);
+  }
+  .sub {
+    margin-top: 12px;
+    font-size: 18px;
+    max-width: 560px;
+    color: #d9d4e4;
+  }
+  .btn {
+    display: inline-block;
+    margin-top: 32px;
+    padding: 14px 26px;
+    background: var(--cyan);
+    color: var(--ink);
+    font-weight: 800;
+    text-decoration: none;
+    border-radius: 6px;
+    box-shadow: 4px 4px 0 var(--red);
+  }
+  .btn:hover { transform: translate(-1px,-1px); box-shadow: 5px 5px 0 var(--red); }
+
+  /* Pitch */
+  section { padding: 64px 0; }
+  .pitch p { font-size: 19px; max-width: 720px; }
+
+  /* Hook cards */
+  .cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 24px;
+    margin-top: 8px;
+  }
+  .card {
+    background: #fff;
+    border: 3px solid var(--ink);
+    border-radius: 14px;
+    padding: 28px 24px 24px;
+    position: relative;
+    box-shadow: 6px 6px 0 var(--ink);
+  }
+  .card .suit {
+    position: absolute; top: 12px; right: 16px;
+    font-size: 28px; font-weight: 900;
+  }
+  .card:nth-child(1) .suit { color: var(--ink); }
+  .card:nth-child(2) .suit { color: var(--red); }
+  .card:nth-child(3) .suit { color: var(--red); }
+  .card h3 { font-size: 21px; margin-bottom: 8px; padding-right: 28px; }
+  .card p { color: var(--muted); }
+
+  /* Status */
+  .status {
+    background: var(--yellow);
+    border-top: 3px solid var(--ink);
+    border-bottom: 3px solid var(--ink);
+  }
+  .status h2 { font-size: 28px; margin-bottom: 10px; }
+  .status p { max-width: 680px; font-size: 18px; }
+
+  footer {
+    padding: 36px 0 48px;
+    color: var(--muted);
+    font-size: 15px;
+  }
+  footer a { color: var(--ink); }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <div class="logo">Loop <span>'n'</span> Loot</div>
+    <p class="tagline">Your deck is your life.</p>
+    <p class="sub">A roguelite tabletop roleplaying game played with ordinary playing cards. No dice. Fast fights, deadly loops.</p>
+    <a class="btn" href="#discord">Join the playtest on Discord</a>
+  </div>
+</header>
+
+<section class="pitch">
+  <div class="wrap">
+    <p>Each player brings one deck of cards. Your hit points are a pile of your own cards, so every wound feeds the deck you draw from and every heal starves it. Every test is a poker hand. When one character falls, the whole party falls: you keep one mastered ability, and you loop back stronger.</p>
+  </div>
+</section>
+
+<section style="padding-top:0">
+  <div class="wrap cards">
+    <div class="card">
+      <div class="suit">♠</div>
+      <h3>Your deck is your life</h3>
+      <p>Your HP is a stack of your own cards. Take a hit and those cards feed your draws. Heal and your hand grows thinner.</p>
+    </div>
+    <div class="card">
+      <div class="suit">♥</div>
+      <h3>One dies, all die</h3>
+      <p>The party lives and dies together. Death isn't the end: it's how you grow, loop after loop.</p>
+    </div>
+    <div class="card">
+      <div class="suit">♦</div>
+      <h3>Any deck of cards</h3>
+      <p>Pairs, flushes and straights decide your fate. Grab any 52-card deck and play.</p>
+    </div>
+  </div>
+</section>
+
+<section class="status">
+  <div class="wrap">
+    <h2>A new edition is in development</h2>
+    <p>Loop 'n' Loot is being rebuilt from the ground up, with faster fights and a new character system. The free rules will come back online as an open playtest. The 2025 quickstart is the previous edition.</p>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    Designed by Olivier Chateau · <a href="mailto:contact@loopnloot.com">contact@loopnloot.com</a>
+  </div>
+</footer>
+
+</body>
+</html>
